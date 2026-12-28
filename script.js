@@ -8,9 +8,9 @@ function newPromise(){
 	return new Promise((resolve, reject) => {
 		setTimeout(() => {
 			if(age.value > 18){
-				resolve('Welcome, . You can vote')
+				resolve(`Welcome, ${name.value}. You can vote`)
 			} else{
-				reject("Oh sorry . You aren't old enough.")
+				reject(`Oh sorry ${name.value}. You aren't old enough.`)
 			}
 		},4000)
 	})
